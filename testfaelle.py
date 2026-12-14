@@ -63,7 +63,7 @@ FAELLE = [
     ("Eiweißbrot", "aldi", "Eiweißbrot", False),
     ("Achterbahn", "unsortiert", None, False),
     ("Zehnkornbrot", "unsortiert", None, False),
-    ("2 Lauch", "unsortiert", None, True),
+    ("2 Lauch", "aldi", "Lauch", True),
     # Schreibweisen von Alexa
     ("T. k. himbeeren", "edeka", "TK Himbeeren", False),
     ("T. k. laugenstangen", "edeka", "TK Laugenstangen", False),
@@ -115,6 +115,23 @@ FAELLE = [
     ("körniger Frischkäse", "edeka", "körniger Frischkäse", False),
     ("Chipsfrisch", "aldi", "Chipsfrisch", False),
     ("Edeka Chipsfrisch", "edeka", "Chipsfrisch", False),
+    # Einkauf ohne Zuordnung, ergänzt am 14.12.2026
+    ("2 mal Maultaschen", "edeka", "Maultaschen", True),
+    ("Pfefferonen", "edeka", "Pepperoni", False),
+    ("2x Pepperoni", "edeka", "Pepperoni", True),
+    ("Haferflocken Blütenzart", "edeka", "Haferflocken", False),
+    ("Kernige haferflocken vorrat", "edeka", "Kernige Haferflocken", False),
+    ("Scheibenkäse Aldi", "aldi", "Scheibenkäse", False),
+    ("Kräuterquark", "aldi", "Kräuterquark", False),
+    ("500 g Hähnchenbrust", "edeka", "Hähnchenbrust", True),
+    ("500g Hähnchen", "edeka", "Hähnchen", True),
+    ("2 Putenschnitzel (Angebot)", "edeka", "Putenschnitzel", True),
+    ("Flens Radler 0,0", "edeka", "Flens Radler", False),
+    ("Walnüsse", "unsortiert", None, False),
+    ("Lidl Erdnussbutter", "unsortiert", None, False),
+    ("2 Walnüsse", "unsortiert", None, True),
+    ("Chips", "edeka", "Chips", False),
+    ("Hähnchen-/Putenaufschnitt", "aldi", "Hähnchen-/Putenaufschnitt", False),
 ]
 
 # Text für die Liste: (Eingabe, erwartete Anzeige)
@@ -142,4 +159,8 @@ ANZEIGE = [
     ("Sour cream", "Sour Cream"),
     ("Sour creme", "Sour Cream"),
     ("Zwei pizzateig kits", "Zwei Pizzateig Kits"),
+    ("Sourcream", "Sour Cream"),
+    ("Kokosmilch", "Kokosnussmilch"),
+    ("Gekochter Schinken", "Kochschinken"),
+    ("2x Pfefferonen", "2x Pepperoni"),
 ]

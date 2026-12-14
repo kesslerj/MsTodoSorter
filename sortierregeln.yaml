@@ -4,7 +4,7 @@
 # Eine Kopie liegt im Repo kesslerj/MsTodoSorter, dort liest sort_todos.py
 # dieselbe Datei. Nach jeder Aenderung hier die Kopie im Repo nachziehen.
 #
-# Zuordnung (custom_templates/einkaufsliste.jinja und sort_todos.py):
+# Zuordnung (custom_templates/einkaufsliste.jinja und sortierung.py):
 # 1. Text glaetten: Leerzeichen zusammengefasst, "schreibweisen" ersetzt, klein.
 # 2. Mengenangabe vorne abschneiden ("2x", "500g", "fuenf hundert gramm").
 # 3. Ein Eintrag passt, wenn der Rest gleich ist oder mit Eintrag + Leerzeichen
@@ -31,12 +31,18 @@ laeden:
       - Rucola
       - Tomaten
       - Snacktomaten
+      - Cherrytomaten
       - Gurke
       - Paprika
       - Schalotten
       - Ingwer
       - Rosenkohl
       - Brokkoli
+      - Champignons
+      - Pilze
+      - Kürbis
+      - Lauch
+      - Spitzkohl
       # Konserven etc.
       - Apfelmus
       - Senf
@@ -47,16 +53,19 @@ laeden:
       - Graubrot
       - Eiweißbrot
       - Kaffee
+      - Kaffeebohnen
       # Schoki, Kekse, Nudeln, Reis
       - Schoki
       - Reis
       - Reis hellblau
+      - Eiweißnudeln
       # Kuehltheke
       - Pizzateig Kit
       - Pizzateig Kits
       - Hähnchen-/Putenaufschnitt
       - Salami
       - Gouda
+      - Scheibenkäse
       - Erzherzog Johann
       - Parmesan
       - Ziegenfrischkäse
@@ -64,6 +73,7 @@ laeden:
       - Bresso
       - Sour Cream
       - Eiweiß Schokomousse
+      - Kräuterquark
       # Getraenke, Chips, Nuesse
       - Cola
       - Apfelschorle
@@ -87,23 +97,35 @@ laeden:
       - Hella
       - Osaft
       - Bionade
+      - Flens Radler
+      # Chips, Haferflocken, Puffies, Zwieback
+      - Chips
+      - Haferflocken
+      - Kernige Haferflocken
+      - Puffies
+      - Zwieback
       # Konserven
       - Passierte Tomaten
       - Brühe
       - Erasco
       - Asia Suppe
       - Gewürzgurken
+      - Pepperoni
       - Schwarze Oliven
       - Seelachsschnitzel
       # Backen
       - Mehl
       - Backpulver
       - Nesquik
+      - Hefe
+      - Orangeat
+      - Zitronat
+      - Marzipanrohmasse
       # Brot
       - Paniermehl
-      - Puffies
       - Roggen Vollkornbrot GG
       # Obst, Gemuese und Bio
+      - Olivenöl
       - Möhren
       - Milch
       - Joghurt
@@ -112,11 +134,16 @@ laeden:
       - Currypaste
       - Heinz Knoblauch Sauce
       - Pommes Sauce
+      - Papa Joes Sauce
+      - Remoulade
+      - Sauce Hollandaise
       - Limettensaft
       - Sambal
       - Barilla
       - Ravioli
+      - Maultaschen
       # Fleischregal
+      - Chorizo
       - GG Oliven
       - Getrocknete Tomaten
       - Abraham Schinken
@@ -129,6 +156,7 @@ laeden:
       - Wiener Würstchen
       # MoPro
       - Krautsalat
+      - Fleischsalat
       - Streukäse
       - Mozzarella
       - Saint Albray
@@ -141,12 +169,16 @@ laeden:
       - Magerquark
       - Sahne
       - Schmand
+      - Creme Fraiche
       - Cremefine
       - Skyr
       - Butterschmalz
       # Theke
       - Leberwurst / Aufschnitt
       - Hackfleisch
+      - Hähnchenbrust
+      - Hähnchen
+      - Putenschnitzel
       - Käse
       - Käsepapier
       # TK
@@ -156,6 +188,7 @@ laeden:
       - Eis
       # Suesswaren
       - Haribo
+      - Hustenbonbons
 
 # Laden-Praefixe vor dem Produktnamen. "GG" = Gut & Guenstig von Edeka.
 praefixe:
@@ -174,6 +207,10 @@ schreibweisen:
   # Andere Namen fuer Eintraege oben
   "geschirrtabs": "Spülmaschinentabs"
   "sour creme": "Sour Cream"
+  "sourcream": "Sour Cream"
+  "kokosmilch": "Kokosnussmilch"
+  "gekochter schinken": "Kochschinken"
+  "pfefferonen": "Pepperoni"
 
 # Mengenangaben vorne. Eine Zahl ("2", "2,5", "2x") oder eine Folge von
 # Zahlwoertern, auch zusammengeschrieben ("fuenfhundert"), optional mit
@@ -187,7 +224,7 @@ mengen:
   einheiten: [g, gr, gramm, kg, kilo, kilogramm, l, liter, ml, stück, stk,
               packung, packungen, pack, päckchen, dose, dosen, flasche, flaschen,
               becher, tüte, tüten, glas, gläser, bund, stange, stangen, beutel,
-              netz, sack, säcke, säckchen]
+              netz, sack, säcke, säckchen, mal]
   groessen: [klein, kleine, kleiner, kleines, kleinen, groß, große, großer,
              großes, großen, gross, grosse, grosser, grosses, grossen, mittel,
              mittlere, mittlerer, mittleres, mittleren]
